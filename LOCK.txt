@@ -11,4 +11,7 @@ Remember to remove your 'LOCK' when done and ensure that push has relevant comme
 
 Log:
 
-
+FILE: HighComputingBoard.kicad*
+LOCKED BY: Christian Galvez (9067-53748)
+START: 11/15/2026 @ 15:00
+STATUS: Exploring DDR3L routing
