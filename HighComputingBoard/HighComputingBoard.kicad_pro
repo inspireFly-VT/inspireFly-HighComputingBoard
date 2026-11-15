@@ -290,11 +290,14 @@
   },
   "pcbnew": {
     "last_paths": {
+      "gencad": "",
       "idf": "",
       "netlist": "",
       "plot": "",
+      "pos_files": "",
       "specctra_dsn": "",
       "step": "",
+      "svg": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -429,7 +432,7 @@
         "uuid": "fa412691-d527-4b72-9ef4-7c1ef822c94a"
       }
     ],
-    "used_designators": "",
+    "used_designators": "U1-9",
     "variants": []
   },
   "sheets": [
