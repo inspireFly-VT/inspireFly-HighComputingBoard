@@ -432,7 +432,7 @@
         "uuid": "fa412691-d527-4b72-9ef4-7c1ef822c94a"
       }
     ],
-    "used_designators": "U2-9,U11",
+    "used_designators": "U1-9,U11",
     "variants": []
   },
   "sheets": [
@@ -443,6 +443,10 @@
     [
       "041d18cd-f6b9-4646-ba2a-924599e83526",
       "DDR3L"
+    ],
+    [
+      "7d7dbdc8-ecfe-4f2f-babf-5c136b8a92a1",
+      "STM32"
     ]
   ],
   "text_variables": {},
