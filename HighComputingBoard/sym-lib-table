@@ -2,5 +2,6 @@
 	(version 7)
 	(lib (name "STM32MP235DAL3") (type "KiCad") (uri "${KIPRJMOD}/STM32MP235DAL3.kicad_sym") (options "") (descr ""))
 	(lib (name "AS4C512M16D3LA") (type "KiCad") (uri "${KIPRJMOD}/AS4C512M16D3LA.kicad_sym") (options "") (descr ""))
+	(lib (name "MT41K512M16VRP-107") (type "KiCad") (uri "${KIPRJMOD}/MT41K512M16VRP-107.kicad_sym") (options "") (descr ""))
 	(lib (name "inspireFly") (type "KiCad") (uri "${KIPRJMOD}/inspireFly.kicad_sym") (options "") (descr ""))
 )

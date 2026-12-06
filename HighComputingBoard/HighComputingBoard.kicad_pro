@@ -432,13 +432,17 @@
         "uuid": "fa412691-d527-4b72-9ef4-7c1ef822c94a"
       }
     ],
-    "used_designators": "U10,#PWR13-17",
+    "used_designators": "U2-9,U11",
     "variants": []
   },
   "sheets": [
     [
       "fa412691-d527-4b72-9ef4-7c1ef822c94a",
       "Root"
+    ],
+    [
+      "041d18cd-f6b9-4646-ba2a-924599e83526",
+      "DDR3L"
     ]
   ],
   "text_variables": {},
