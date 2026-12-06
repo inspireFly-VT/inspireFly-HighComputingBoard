@@ -10,7 +10,7 @@ STATUS: List what you are doing
 Remember to remove your 'LOCK' when done and ensure that push has relevant comments to actions done.
 
 Log:
-File: 
-Locked by: 
-Start: 
-Status: 
+File: HighComputingBoard.kicad_sch
+Locked by: Christian Galvez (chant4)
+Start: 12/6/2026 @ 12:30
+Status: Paging Setup
