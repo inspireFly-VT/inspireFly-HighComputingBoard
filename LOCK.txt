@@ -10,7 +10,7 @@ STATUS: List what you are doing
 Remember to remove your 'LOCK' when done and ensure that push has relevant comments to actions done.
 
 Log:
-File: Highcomputingboard.kicad_sch
-Locked by: David Wand (davidw24)
-Start: 12/5/25 10:55PM
-Status: Power management IC schematic work
+File: 
+Locked by: 
+Start:
+Status: 
